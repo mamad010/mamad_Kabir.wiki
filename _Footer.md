@@ -1,0 +1,1 @@
+![](https://github.com/mamad010/mamad_Kabir/issues/1#issue-2194671859)
