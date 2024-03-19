@@ -1,0 +1,1 @@
+![@Cyber_Master_Cyber:ایدی نویسنده اسکریپت https://t.me/Black_hat_cyber_hackers:ایدی چنل هکران سایبری](https://github.com/mamad010/mamad_Kabir/issues/1#issue-2194671859)Welcome to the mamad_Kabir wiki!
